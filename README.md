@@ -14,7 +14,7 @@ O objetivo foi colocar em prática os conhecimentos adquiridos durante o curso, 
 
 ## 🏜️ Modelo usado
 
-[Adicione aqui a imagem do modelo de referência do Figma, caso tenha utilizado.]
+<img src="https://github.com/ismaelsh05/Projeto-DevClub-Currency-converter/blob/main/assets/Captura%20de%20tela%202026-12-23%20105750.png?raw=true">
 
 ## 📝 Meu projeto
 
