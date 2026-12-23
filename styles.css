@@ -1,0 +1,150 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+body {
+    background-color: #8B51FD;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+li {
+    list-style: none;
+    padding-left: 0; 
+}
+
+.white-screen {
+    background-color: #F4F4F4;
+    border-radius: 30px;
+    padding: 44px 24px 23px;
+     width: 375px;
+     margin-bottom: 30px;
+}
+.logo {
+    width: 300px;
+    display: block;
+   margin: 20px auto;
+}
+
+main {
+    background: #F4F4F4;
+    border-radius: 20px;
+}
+
+label {
+    color: #777777;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+select, input {
+    background: #FFFFFF;
+    border: 1px solid #BBBBBB;
+    color: #555555;
+    border-radius: 4px;
+    height: 48px;
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 24px;
+    appearance: none;
+    padding-left: 18px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button {
+    background: #772FD3;
+    border-radius: 5px;
+    width: 100%;
+    border: none;
+    height: 48px;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+section {
+    border: 1px solid #772FD3;
+    border-radius: 20px;
+    margin-top: 36px;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Real, img  {
+    width: 65px;
+}
+.arrow-img {
+    margin: 15px 0;
+}
+
+.currency-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.currency {
+    color: #777777;
+    font-size: 14px;
+}
+
+.currency-value, .currency-value-to-convert {
+    color: #555555;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+footer {
+    font-family: Arial, sans-serif, Helvetica, sans-serif;
+    font-weight: normal;
+    color: #000;
+    font-size: 16px;
+}
+
+.dev {
+    color: #047d1a;
+    font-weight: bold;
+    text-shadow: 0 0 1px #081A24;
+    opacity: 0.8; /*deixa trasparente*/
+    font-family: Arial, sans-serif, Helvetica, sans-serif;
+
+}
+
+@media screen and (max-width: 450px) {
+    .logo {
+        width: 60%;
+    }
+     body {
+        padding: 0;
+        margin: auto;
+        width: 90%;
+        display: block;
+    }
+    .white-screen {
+        width: auto;
+}
+}
+
+@media screen and (max-width: 390px) {
+
+    .logo {
+        width: 45%;
+    }
+}

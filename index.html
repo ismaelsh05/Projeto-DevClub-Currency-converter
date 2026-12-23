@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+    <title>Conversor de moedas</title>
+</head>
+<body>
+      <img class="logo" src="./assets/logo.gif" alt="logo de dinheiro">
+    <div class="white-screen">
+    <main>
+        <label>
+            Converter <b>de</b>
+            <select class="select-converter">
+                <option value="BRL" selected>R$ Real brasileiro</option>
+                <option value="USD">US$ Dólar americano</option>
+                <option value="EUR">€ Euro europeu</option>
+                <option value="GBP">£ Libra britânica</option>
+                <option value="BTC">₿ Bitcoin</option>
+            </select>
+        </label>
+
+         <label>
+            Converter <b>para</b>
+            <select class="select-converter-to">
+                <option value="USD" selected>US$ Dólar americano</option>
+                <option value="BRL">R$ Real brasileiro</option>
+                <option value="EUR">€ Euro europeu</option>
+                <option value="GBP">£ Libra britânica</option>
+                <option value="BTC">₿ Bitcoin</option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input class="input-currency" type="number" min="0" step="0.1" required placeholder="Digite um valor">
+        </label>
+
+        <button class="convert-button">Converter</button>
+    </main>
+
+    
+    
+    <section>
+     <div class="currency-box">
+        <img class="Real" src="./assets/Real 2.png" alt="moeda a Converter">
+        <p class="currency">Real</p>
+        <p class="currency-value-to-convert">R$ 10.000,00</p>
+     </div>
+
+     <img class="arrow-img" src="./assets/Arrow.png" alt="seta">
+     <div class="currency-box">
+        <img class="currency-img" src="./assets/Dólar 2.png" alt="moeda do convertida">
+        <p class="currency" id="currency-name">Dólar</p>
+        <p class="currency-value">$ 2.000,00</p>
+     </div>
+    </section>
+    </div>
+         <footer> <p class="p2">&copy; 2026 <b class="dev">DevClub</b>, feito por Ismael.</p></footer>
+</body>
+</html>
