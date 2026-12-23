@@ -15,6 +15,7 @@ O objetivo foi colocar em prática os conhecimentos adquiridos durante o curso, 
 ## 🏜️ Modelo usado
 
 <img src="https://github.com/ismaelsh05/Projeto-DevClub-Currency-converter/blob/main/assets/Captura%20de%20tela%202026-12-23%20105750.png?raw=true">
+<img src="https://github.com/ismaelsh05/Projeto-DevClub-Currency-converter/blob/main/assets/Captura%20de%20tela%202026-12-23%20105819.png?raw=true">
 
 ## 📝 Meu projeto
 
