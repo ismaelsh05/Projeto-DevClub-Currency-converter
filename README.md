@@ -1,0 +1,37 @@
+# 🚀 Projeto DevClub
+
+Repositório criado para armazenar os projetos desenvolvidos durante meus estudos no curso de desenvolvimento web do DevClub.
+
+O objetivo é colocar em prática os conhecimentos que estou adquirindo, desenvolvendo minhas habilidades e evoluindo na criação de páginas web.
+
+## 💻 Projeto
+
+### 💱 Conversor de Moedas
+
+Projeto desenvolvido durante meus estudos no DevClub, com foco na criação de uma página web para conversão de moedas. O projeto permite converter valores entre Dólar, Euro, Libra, Real e Bitcoin, utilizando HTML, CSS e JavaScript.
+
+O objetivo foi colocar em prática os conhecimentos adquiridos durante o curso, trabalhando com a estrutura da página, estilização e funcionalidades de conversão.
+
+## 🏜️ Modelo usado
+
+[Adicione aqui a imagem do modelo de referência do Figma, caso tenha utilizado.]
+
+## 📝 Meu projeto
+
+[Adicione aqui as imagens do seu projeto.]
+
+## 🎨 Design
+
+O projeto foi desenvolvido com base em um modelo de referência do Figma, utilizado como inspiração para a construção da página web.
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML
+- CSS
+- JavaScript
+
+## 🎯 Objetivo
+
+Praticar e aprimorar meus conhecimentos em desenvolvimento web, criando projetos e aplicando os conceitos aprendidos durante as aulas do DevClub.
+
+📚 Projetos desenvolvidos durante minha jornada de aprendizado em programação.
